@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hero-top: #4A90A4;
+  --color-hero-bottom: #2C6B7F;
+  --color-card: #2D3748;
+  --color-card-light: #3A4A5C;
+  --color-bg: #1A202C;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: white;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide scrollbar but keep scroll functionality */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
